@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e6d11b;
+}
+
+/* HEADER */
+header {
+    background: #2c3e50;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* HERO SECTION */
+.hero {
+    background: url('https://via.placeholder.com/1200x400') center/cover no-repeat;
+    padding: 100px 20px;
+    text-align: center;
+    color: rgb(60, 19, 240);
+}
+
+.hero .btn {
+    background: #e67e22;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.hero .btn:hover {
+    background: #d35400;
+}
+
+/* PRODUK */
+.produk-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.produk-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.produk-card {
+    background: white;
+    padding: 15px;
+    width: 220px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.beli {
+    background: #1f09e4;
+    padding: 10px 90px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.produk-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.produk-card button {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.produk-card button:hover {
+    background: #2980b9;
+}
+
+/* TENTANG & KONTAK */
+.tentang-section,
+.kontak-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
